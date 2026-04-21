@@ -2,4 +2,4 @@ praw==6.3.1
 prawcore==1.0.1
 glob2==0.5
 TwitterAPI==2.5.9
-python-dotenv==0.10.3
+python-dotenv==1.2.2
